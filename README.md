@@ -1,4 +1,4 @@
-# https://github.com/alexanderbrevig/kicad-db-unified
+# [kicad-db-unified](https://github.com/alexanderbrevig/kicad-db-unified)
 
 > [!NOTE]  
 > Just an absolute minimal example of getting a sqlite KiCAD library set up
