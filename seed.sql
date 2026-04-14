@@ -9,6 +9,9 @@ INSERT INTO resistors (Value, Package, LCSC, Datasheet) VALUES
     ('100k', '0603', 'C25803', 'https://www.lcsc.com/product-detail/C25803.html'),
     ('1M',   '0603', 'C26083', 'https://www.lcsc.com/product-detail/C26083.html');
 
+INSERT INTO resistors (Value, Package, MPN, LCSC, Datasheet) VALUES
+    ('1k-0.1%', '0603', 'RT0603BRD071KL', 'C110776', 'https://www.lcsc.com/datasheet/C110776.pdf');
+
 -- Capacitors (SMD ceramic)
 INSERT INTO capacitors (Value, Package, LCSC, Datasheet) VALUES
     ('100pF', '0603', 'C14858', 'https://www.lcsc.com/product-detail/C14858.html'),
