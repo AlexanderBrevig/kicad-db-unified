@@ -1,6 +1,6 @@
 # kicad-db-unified
 
-> TODO: add note about youtube video here !!!
+https://www.youtube.com/watch?v=uguDKgn6L-I
 
 A unified KiCad database library. One SQLite database, one `.kicad_dbl` file, all your components.
 
